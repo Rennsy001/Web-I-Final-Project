@@ -225,11 +225,12 @@ VIDEO
   }
 }
 
-.hero-content {
-  animation: fadeInUp 1s ease-in-out;
-}
-
-.introduction-container {
+.hero-content,
+.introduction-container,
+.more-introduction-images,
+.card-grid,
+.featured-destination-grid,
+.video-container {
   animation: fadeInUp 1s ease-in-out;
 }
 
