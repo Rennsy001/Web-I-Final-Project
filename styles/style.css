@@ -23,6 +23,22 @@ body {
   line-height: 1.6;
 }
 
+h1 {
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+p {
+  font-size: 14px;
+}
+
 h1,
 h2,
 h3 {
@@ -114,6 +130,7 @@ button {
 button:hover {
   background-color: #b45309;
   border-color: #b45309;
+  transition: 0.2s ease-in-out;
 }
 
 .button:active,
