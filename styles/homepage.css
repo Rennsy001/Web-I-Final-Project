@@ -8,7 +8,7 @@
   align-items: center;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("../assets/hero-image.jpg");
+    url("../assets/homepage/hero-image.jpg");
   background-size: cover;
   background-position: center;
   color: white;
@@ -38,13 +38,59 @@
             INTRODUCTION
 ========================= */
 .introduction-container {
-  padding: 4rem 0;
   background-color: #f5f7f6;
 }
 
+.introduction-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.introduction-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.introduction-content img {
+  width: 100vw;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.introduction-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.introduction-content p {
+  font-size: 16px;
+}
+
+.more-introduction-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.more-introduction-images img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
 /* =========================
-CARDS
+     Travel Highlights
 ========================= */
+
+.travel-highlights-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
 
 .card-grid {
   display: grid;
@@ -81,28 +127,76 @@ CARDS
 FEATURED DESTINATION
 ========================= */
 
+.featured-destination-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.featured-destination-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
 .featured {
   display: flex;
-  align-items: center;
-  gap: 2rem;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
   background-color: white;
-  padding: 1.5rem;
+  padding: 1rem;
   border-radius: 10px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  max-height: 520px;
 }
 
 .featured img {
-  width: 50%;
   border-radius: 8px;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
 }
 
 .featured-content {
-  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.featured-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.learn-more-button {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  background-color: #d97706;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  text-align: center;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.learn-more-button:hover {
+  background-color: #b45309;
+  transition: 0.2s ease-in-out;
 }
 
 /* =========================
 VIDEO
 ========================= */
+.video-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
 
 .video {
   width: 100%;
@@ -133,4 +227,47 @@ VIDEO
 
 .hero-content {
   animation: fadeInUp 1s ease-in-out;
+}
+
+.introduction-container {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+/* =========================
+         Media Queries
+========================= */
+
+/* For smaller screens */
+@media (max-width: 1024px) {
+  .introduction-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+}
+
+/* For smaller screens */
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .more-introduction-images {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+  }
+
+  .featured-destination-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
 }

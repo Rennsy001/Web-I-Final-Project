@@ -167,7 +167,11 @@ TABLET
 Maximum width: 900px
 ========================= */
 
-@media (max-width: 900px) {
+@media (max-width: 800px) {
+  header .container {
+    flex-direction: column;
+  }
+
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -200,8 +204,18 @@ Maximum width: 600px
     text-align: center;
   }
 
+  header .container {
+    gap: 0.5rem;
+    padding: 0 1rem;
+  }
+
   nav {
     justify-content: center;
+  }
+
+  nav a {
+    font-size: 12px;
+    padding: 0.3rem 0.5rem;
   }
 
   .hero {
