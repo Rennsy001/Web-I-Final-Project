@@ -1,0 +1,72 @@
+/* =========================
+PAGE HEADER
+========================= */
+
+.page-header {
+  background-color: #e6f4f1;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.page-header p {
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================
+REGION LINKS
+========================= */
+
+.region-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.region-links a {
+  background-color: white;
+  color: #064e3b;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #064e3b;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.region-links a:hover {
+  background-color: #064e3b;
+  color: white;
+}
+
+/* =========================
+PROVINCES
+========================= */
+
+.province-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.province-card {
+  background-color: white;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.province-card h3 {
+  color: #064e3b;
+}
+
+.province-card a {
+  color: #047857;
+  font-weight: 600;
+}
+
+.province-card a:hover {
+  color: #d97706;
+}
