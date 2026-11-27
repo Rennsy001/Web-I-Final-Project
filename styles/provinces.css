@@ -80,3 +80,11 @@ PROVINCES
 .province-card a:hover {
   color: #064e3b;
 }
+
+@media (max-width: 800px) {
+  .province-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1.5rem;
+  }
+}

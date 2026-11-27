@@ -55,7 +55,6 @@ DESTINATIONS
 .destination-info ul {
   list-style: none;
   margin-bottom: 0.75rem;
-  padding-left: 1.25rem;
 }
 
 .destination-info li {
@@ -65,9 +64,7 @@ DESTINATIONS
 }
 
 .destination-info .button {
-  align-self: center;
-  transform: scale(0.8);
-  margin-top: auto;
+  font-size: 14px;
 }
 
 /* =========================
@@ -112,6 +109,21 @@ TRAVEL TIPS
   border-radius: 10px;
 }
 
+.tips h2 {
+  margin-bottom: 1rem;
+}
+
 .tips li {
   margin-bottom: 0.5rem;
+  margin-left: 1rem;
+}
+
+@media (max-width: 800px) {
+  .destination {
+    flex-direction: column;
+  }
+  .destination img {
+    width: 100%;
+    height: 300px;
+  }
 }
